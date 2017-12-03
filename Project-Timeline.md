@@ -10,6 +10,7 @@
 * Verify Installation of tools & libraries via tutorial tasks
     * ASR - SARMATA - client app
     * Audio in python
+* SRGS, BNF study
 
 # 4: 21/12/17 - 11/1/18
 * Implement IVR dialogue in Python

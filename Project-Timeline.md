@@ -11,7 +11,7 @@
     * ASR - SARMATA - client app
     * Audio in Python
 * Get familiar with SRGS and BNF
-* Investigate ways to classification in Python
+* Investigate ways of classification in Python
 
 # 4: 21/12/17 - 11/1/18
 * Implement IVR dialogue in Python

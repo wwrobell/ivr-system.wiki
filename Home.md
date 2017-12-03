@@ -1,5 +1,5 @@
 Welcome to the ivr-system wiki!
 
-[Introduction](https://github.com/wwrobell/ivr-system/wiki/Home/Introduction) 
+[Introduction](https://github.com/wwrobell/ivr-system/wiki/Introduction) 
 
-[Project Timeline](https://github.com/PolicyStat/gitlit/wiki/Getting-Started)
+[Project Timeline](https://github.com/wwrobell/ivr-system/wiki/Project-Timeline)

@@ -3,7 +3,7 @@
 * Specify key features for the system
 
 # 2: 7/12/17 - 14/12/17
-* Investigate dialogue keywords (what user can say to get solution?)
+* Investigate dialogue keywords (what user can say to get specific solution?)
 * Create own IVR dialogue flow diagram
 
 # 3: 14/12/17 - 21/12/17

@@ -12,4 +12,4 @@
 # Threats:
 * New competition
 * Fear and lack of trust related to new technology
-* Bad reputation (many people lose their job)
+* Bad reputation (many people may lose their job)

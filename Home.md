@@ -4,6 +4,6 @@ Welcome to the ivr-system wiki!
 
 [Key features](https://github.com/wwrobell/ivr-system/wiki/Key-features) 
 
-[Project Timeline](https://github.com/wwrobell/ivr-system/wiki/Project-Timeline)
+[Project timeline](https://github.com/wwrobell/ivr-system/wiki/Project-timeline)
 
 [SWOT analysis](https://github.com/wwrobell/ivr-system/wiki/SWOT-analysis)

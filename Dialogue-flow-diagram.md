@@ -1,2 +1,2 @@
 # Main menu
-![](http://ibb.co/fhDu4R)
+![](http://image.ibb.co/duBQB6/diagram_1.png)
